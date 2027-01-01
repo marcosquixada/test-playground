@@ -1,4 +1,4 @@
-# Daily Founder Brief — 2026-12-31
+# Daily Founder Brief — 2027-01-01
 
 ## Produto
 
